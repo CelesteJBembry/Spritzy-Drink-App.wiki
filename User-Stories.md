@@ -1,10 +1,10 @@
-Welcome to the Project-1 wiki!
+# Welcome to the Project-1 wiki!
 
-Project: Spritzy Drink App
+# Project: Spritzy Drink App
 
-######################################
-Content Added by Lewis:
-######################################
+`<h2>Content Added by Lewis:</h2>`
+
+`<hr>`
 
 User story
 
