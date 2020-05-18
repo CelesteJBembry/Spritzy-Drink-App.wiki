@@ -2,10 +2,9 @@
 
 # Project: Spritzy Drink App
 
-`<h2>Content Added by Lewis:</h2>`
+`Content Added by Lewis:`
 
-`<hr>`
-
+***
 User story
 
 Type of user:
