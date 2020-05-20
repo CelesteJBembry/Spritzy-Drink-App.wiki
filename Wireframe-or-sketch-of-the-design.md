@@ -37,4 +37,15 @@ How much alcohol do we need?
 How much will this cost me?
 How many drinks do you want to make: then display the ingredient qty based on number of drinks?
 
-Potential API's: 
+Potential API's:
+
+The CocktailDB APIs:
+https://www.thecocktaildb.com/api/json/v1/1/search.php?f=a
+
+https://www.thecocktaildb.com/api/json/v1/1/random.php
+
+**`List the categories, glasses, ingredients or alcoholic filters`**
+https://www.thecocktaildb.com/api/json/v1/1/list.php?c=list
+https://www.thecocktaildb.com/api/json/v1/1/list.php?g=list
+https://www.thecocktaildb.com/api/json/v1/1/list.php?i=list
+https://www.thecocktaildb.com/api/json/v1/1/list.php?a=list 
