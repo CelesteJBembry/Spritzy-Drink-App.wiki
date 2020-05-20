@@ -1,11 +1,14 @@
-Project title: 
-Project description: 
-User story:
+# Project title: Spritzy Drink Suggestion App
+Project description: Mixed-drink suggestion app
+
+## User story:
 Type of user: As a 21 year old (of legal age) person that is a bartender, social event coordinator/planner, and anyone interested in finding new mixed drink suggestions.
 
-Goal: We want to create a web app that searches online for ingredients to make new mixed drinks when user inputs the event theme, fruit options they want to include in their drink, and other ingredients that the user selects from those provided in the app.
+## Goal: 
+We want to create a web app that searches online for ingredients to make new mixed drinks when user inputs the event theme, fruit options they want to include in their drink, and other ingredients that the user selects from those provided in the app.
 
-Benefits: This will help busy social event coordinators/planners, with limited time, to find mixed drink recipes to help them plan their social events. This app will also help bartenders and anyone searching for new mixed drink recipes and suggestions.
+## Benefits: 
+This will help busy social event coordinators/planners, with limited time, to find mixed drink recipes to help them plan their social events. This app will also help bartenders and anyone searching for new mixed drink recipes and suggestions.
 
 Wireframe or sketch of the design APIs to be used: 
 https://www.thecocktaildb.com/api.php
@@ -22,7 +25,7 @@ What's your event?
 -Wedding
 -Baby Shower
 
-How big is your event (how much alcohol is needed?
+How big is your event (how much alcohol is needed?)
 -user Input
 
 Filters (what don't they want): specific alcohol, mixers, fruit
@@ -50,5 +53,5 @@ https://www.thecocktaildb.com/api/json/v1/1/list.php?g=list
 https://www.thecocktaildb.com/api/json/v1/1/list.php?i=list
 https://www.thecocktaildb.com/api/json/v1/1/list.php?a=list 
 
-**Initial App Mockup**
+**Initial App Mockup: **
 [Tentative Mockup of Initial Spritzy Drink Suggestion App](https://github.com/CelesteJBembry/Project-1/blob/lewis/Assets/goodtimesocial.jpg)
