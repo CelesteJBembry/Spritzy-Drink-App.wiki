@@ -49,3 +49,6 @@ https://www.thecocktaildb.com/api/json/v1/1/list.php?c=list
 https://www.thecocktaildb.com/api/json/v1/1/list.php?g=list
 https://www.thecocktaildb.com/api/json/v1/1/list.php?i=list
 https://www.thecocktaildb.com/api/json/v1/1/list.php?a=list 
+
+**Initial App Mockup**
+[Tentative Mockup of Initial Spritzy Drink Suggestion App](https://github.com/CelesteJBembry/Project-1/blob/lewis/Assets/goodtimesocial.jpg)
